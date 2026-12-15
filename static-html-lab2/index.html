@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EcoPulse — Лабораторна робота №2 (Чистий HTML/CSS)</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header id="top-bar">
+    <div class="box-container">
+      <a href="index.html" class="brand">EcoPulse</a>
+      <nav aria-label="Головне меню">
+        <ul class="menu">
+          <li><a href="index.html" data-active="true">Головна</a></li>
+          <li><a href="catalog.html">Каталог локацій</a></li>
+          <li><a href="report.html">Подати звіт</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="box-container">
+    <section class="banner">
+      <span class="badge-abs">Live 24/7</span>
+      <h1>Моніторинг та порятунок дикої природи</h1>
+      <p>Семантична верстка веб-сайту без використання сторонніх бібліотек чи фреймворків.</p>
+    </section>
+
+    <section>
+      <h2>Активні фотопастки заповідників</h2>
+      <table class="eco-table">
+        <thead>
+          <tr>
+            <th>Код</th>
+            <th>Заповідник</th>
+            <th>Об'єкт спостереження</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>#104</td>
+            <td>Карпатський біосферний</td>
+            <td>Рись євразійська</td>
+          </tr>
+          <tr>
+            <td>#212</td>
+            <td>Поліський заповідник</td>
+            <td>Лось європейський</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>Карта заповідних секторів (Image Map)</h2>
+      <img src="https://via.placeholder.com/600x150/2d6a4f/ffffff?text=Карпати+|+Полісся+|+Дельта+Дністра" alt="Карта регіонів" usemap="#ecomap" width="600" height="150">
+      <map name="ecomap">
+        <area shape="rect" coords="0,0,200,150" href="catalog.html" alt="Карпати">
+        <area shape="rect" coords="200,0,400,150" href="catalog.html" alt="Полісся">
+        <area shape="rect" coords="400,0,600,150" href="catalog.html" alt="Дельта Дністра">
+      </map>
+    </section>
+
+    <section class="lists-grid">
+      <div>
+        <h3>Напрямки роботи (Маркований список)</h3>
+        <ul>
+          <li>Встановлення фотопасток</li>
+          <li>Патрулювання лісів</li>
+          <li>Очищення водойм</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Алгоритм дії (Нумерований список)</h3>
+        <ol>
+          <li>Фіксація порушення</li>
+          <li>Відправка координат</li>
+          <li>Виїзд волонтерів</li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer id="bottom-bar">
+    <p>© 2026 EcoPulse — Мастєров Гліб Ярославович (КМ-53)</p>
+  </footer>
+</body>
+</html>

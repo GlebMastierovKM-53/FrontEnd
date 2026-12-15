@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Форма звіту — EcoPulse</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header id="top-bar">
+    <div class="box-container">
+      <a href="index.html" class="brand">EcoPulse</a>
+      <nav>
+        <ul class="menu">
+          <li><a href="index.html">Головна</a></li>
+          <li><a href="catalog.html">Каталог локацій</a></li>
+          <li><a href="report.html" data-active="true">Подати звіт</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main class="box-container">
+    <h1>Повідомити про екологічну проблему</h1>
+    <form class="eco-form" action="#" method="post">
+      <label for="loc">Локація:</label>
+      <input type="text" id="loc" name="loc" required>
+
+      <label for="cat">Категорія:</label>
+      <select id="cat" name="cat">
+        <option value="trash">Сміттєзвалище</option>
+        <option value="animal">Травмована тварина</option>
+      </select>
+
+      <label for="desc">Опис:</label>
+      <textarea id="desc" name="desc" rows="4"></textarea>
+
+      <button type="submit">Надіслати</button>
+    </form>
+  </main>
+</body>
+</html>
